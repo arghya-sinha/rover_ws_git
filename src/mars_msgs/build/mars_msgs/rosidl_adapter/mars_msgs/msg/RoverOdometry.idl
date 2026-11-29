@@ -1,0 +1,34 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from mars_msgs/msg/RoverOdometry.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Twist.idl"
+#include "std_msgs/msg/Header.idl"
+
+module mars_msgs {
+  module msg {
+    struct RoverOdometry {
+      @verbatim (language="comment", text=
+        "stamp + frame_id \"odom\"")
+      std_msgs::msg::Header header;
+
+      int32 rover_id;
+
+      @verbatim (language="comment", text=
+        "m")
+      float x;
+
+      @verbatim (language="comment", text=
+        "m")
+      float y;
+
+      @verbatim (language="comment", text=
+        "rad, kept between -pi and pi")
+      float heading;
+
+      @verbatim (language="comment", text=
+        "linear.x in m/s, angular.z in rad/s")
+      geometry_msgs::msg::Twist velocity;
+    };
+  };
+};

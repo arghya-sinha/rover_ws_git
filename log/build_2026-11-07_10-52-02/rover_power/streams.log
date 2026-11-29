@@ -1,0 +1,32 @@
+[2.916s] Invoking command in '/home/arghyasinha/rover_ws/src/rover_power': PYTHONPATH=/home/arghyasinha/rover_ws/build/rover_power/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rover_power build --build-base /home/arghyasinha/rover_ws/build/rover_power/build install --record /home/arghyasinha/rover_ws/build/rover_power/install.log --install-scripts $base/lib/rover_power --single-version-externally-managed install_data
+[3.492s] running egg_info
+[3.509s] writing ../../build/rover_power/rover_power.egg-info/PKG-INFO
+[3.509s] writing dependency_links to ../../build/rover_power/rover_power.egg-info/dependency_links.txt
+[3.510s] writing entry points to ../../build/rover_power/rover_power.egg-info/entry_points.txt
+[3.513s] writing requirements to ../../build/rover_power/rover_power.egg-info/requires.txt
+[3.513s] writing top-level names to ../../build/rover_power/rover_power.egg-info/top_level.txt
+[3.560s] reading manifest file '../../build/rover_power/rover_power.egg-info/SOURCES.txt'
+[3.563s] writing manifest file '../../build/rover_power/rover_power.egg-info/SOURCES.txt'
+[3.563s] running build
+[3.563s] running build_py
+[3.564s] copying rover_power/power_node.py -> /home/arghyasinha/rover_ws/build/rover_power/build/lib/rover_power
+[3.565s] copying rover_power/health_node.py -> /home/arghyasinha/rover_ws/build/rover_power/build/lib/rover_power
+[3.566s] copying rover_power/monitor_node.py -> /home/arghyasinha/rover_ws/build/rover_power/build/lib/rover_power
+[3.567s] running install
+[3.579s] running install_lib
+[3.598s] copying /home/arghyasinha/rover_ws/build/rover_power/build/lib/rover_power/power_node.py -> /home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages/rover_power
+[3.598s] copying /home/arghyasinha/rover_ws/build/rover_power/build/lib/rover_power/health_node.py -> /home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages/rover_power
+[3.599s] copying /home/arghyasinha/rover_ws/build/rover_power/build/lib/rover_power/monitor_node.py -> /home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages/rover_power
+[3.602s] byte-compiling /home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages/rover_power/power_node.py to power_node.cpython-312.pyc
+[3.602s] byte-compiling /home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages/rover_power/health_node.py to health_node.cpython-312.pyc
+[3.603s] byte-compiling /home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages/rover_power/monitor_node.py to monitor_node.cpython-312.pyc
+[3.603s] running install_data
+[3.603s] running install_egg_info
+[3.623s] removing '/home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages/rover_power-0.0.0-py3.12.egg-info' (and everything under it)
+[3.624s] Copying ../../build/rover_power/rover_power.egg-info to /home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages/rover_power-0.0.0-py3.12.egg-info
+[3.627s] running install_scripts
+[3.830s] Installing health_node script to /home/arghyasinha/rover_ws/install/rover_power/lib/rover_power
+[3.830s] Installing monitor_node script to /home/arghyasinha/rover_ws/install/rover_power/lib/rover_power
+[3.832s] Installing power_node script to /home/arghyasinha/rover_ws/install/rover_power/lib/rover_power
+[3.832s] writing list of installed files to '/home/arghyasinha/rover_ws/build/rover_power/install.log'
+[3.872s] Invoked command in '/home/arghyasinha/rover_ws/src/rover_power' returned '0': PYTHONPATH=/home/arghyasinha/rover_ws/build/rover_power/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rover_power build --build-base /home/arghyasinha/rover_ws/build/rover_power/build install --record /home/arghyasinha/rover_ws/build/rover_power/install.log --install-scripts $base/lib/rover_power --single-version-externally-managed install_data

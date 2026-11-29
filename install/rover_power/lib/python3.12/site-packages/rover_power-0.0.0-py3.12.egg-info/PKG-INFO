@@ -1,0 +1,8 @@
+Metadata-Version: 2.1
+Name: rover-power
+Version: 0.0.0
+Summary: rover_power package as part of Task2 of MRT ROS2 assignment
+Maintainer: arghyasinha
+Maintainer-email: arghyasinha922@gmail.com
+License: TODO: License declaration
+Provides-Extra: test

@@ -1,0 +1,20 @@
+running develop
+running egg_info
+creating rover_power.egg-info
+writing rover_power.egg-info/PKG-INFO
+writing dependency_links to rover_power.egg-info/dependency_links.txt
+writing requirements to rover_power.egg-info/requires.txt
+writing top-level names to rover_power.egg-info/top_level.txt
+writing manifest file 'rover_power.egg-info/SOURCES.txt'
+reading manifest file 'rover_power.egg-info/SOURCES.txt'
+writing manifest file 'rover_power.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages/rover-power.egg-link (link to .)
+
+Installed /home/arghyasinha/rover_ws/build/rover_power
+running symlink_data
+creating /home/arghyasinha/rover_ws/install/rover_power/share/ament_index
+creating /home/arghyasinha/rover_ws/install/rover_power/share/ament_index/resource_index
+creating /home/arghyasinha/rover_ws/install/rover_power/share/ament_index/resource_index/packages
+symbolically linking /home/arghyasinha/rover_ws/build/rover_power/resource/rover_power -> /home/arghyasinha/rover_ws/install/rover_power/share/ament_index/resource_index/packages
+symbolically linking /home/arghyasinha/rover_ws/build/rover_power/package.xml -> /home/arghyasinha/rover_ws/install/rover_power/share/rover_power

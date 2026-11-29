@@ -1,0 +1,3 @@
+[console_scripts]
+drive_node = rover_nav.drive_node:main
+odom_node = rover_nav.odom_node:main

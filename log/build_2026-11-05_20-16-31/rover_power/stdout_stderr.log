@@ -1,0 +1,22 @@
+running egg_info
+writing ../../build/rover_power/rover_power.egg-info/PKG-INFO
+writing dependency_links to ../../build/rover_power/rover_power.egg-info/dependency_links.txt
+writing entry points to ../../build/rover_power/rover_power.egg-info/entry_points.txt
+writing requirements to ../../build/rover_power/rover_power.egg-info/requires.txt
+writing top-level names to ../../build/rover_power/rover_power.egg-info/top_level.txt
+reading manifest file '../../build/rover_power/rover_power.egg-info/SOURCES.txt'
+writing manifest file '../../build/rover_power/rover_power.egg-info/SOURCES.txt'
+running build
+running build_py
+copying rover_power/power_node.py -> /home/arghyasinha/rover_ws/build/rover_power/build/lib/rover_power
+running install
+running install_lib
+copying /home/arghyasinha/rover_ws/build/rover_power/build/lib/rover_power/power_node.py -> /home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages/rover_power
+byte-compiling /home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages/rover_power/power_node.py to power_node.cpython-312.pyc
+running install_data
+running install_egg_info
+removing '/home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages/rover_power-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/rover_power/rover_power.egg-info to /home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages/rover_power-0.0.0-py3.12.egg-info
+running install_scripts
+Installing power_node script to /home/arghyasinha/rover_ws/install/rover_power/lib/rover_power
+writing list of installed files to '/home/arghyasinha/rover_ws/build/rover_power/install.log'

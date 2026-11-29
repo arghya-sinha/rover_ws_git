@@ -1,0 +1,22 @@
+[1.563s] Invoking command in '/home/arghyasinha/rover_ws/build/rover_power': PYTHONPATH=/home/arghyasinha/rover_ws/build/rover_power/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/arghyasinha/rover_ws/build/rover_power/build --no-deps symlink_data
+[1.977s] running develop
+[2.079s] running egg_info
+[2.079s] creating rover_power.egg-info
+[2.089s] writing rover_power.egg-info/PKG-INFO
+[2.089s] writing dependency_links to rover_power.egg-info/dependency_links.txt
+[2.089s] writing requirements to rover_power.egg-info/requires.txt
+[2.089s] writing top-level names to rover_power.egg-info/top_level.txt
+[2.089s] writing manifest file 'rover_power.egg-info/SOURCES.txt'
+[2.111s] reading manifest file 'rover_power.egg-info/SOURCES.txt'
+[2.111s] writing manifest file 'rover_power.egg-info/SOURCES.txt'
+[2.132s] running build_ext
+[2.132s] Creating /home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages/rover-power.egg-link (link to .)
+[2.132s] 
+[2.132s] Installed /home/arghyasinha/rover_ws/build/rover_power
+[2.133s] running symlink_data
+[2.133s] creating /home/arghyasinha/rover_ws/install/rover_power/share/ament_index
+[2.133s] creating /home/arghyasinha/rover_ws/install/rover_power/share/ament_index/resource_index
+[2.133s] creating /home/arghyasinha/rover_ws/install/rover_power/share/ament_index/resource_index/packages
+[2.133s] symbolically linking /home/arghyasinha/rover_ws/build/rover_power/resource/rover_power -> /home/arghyasinha/rover_ws/install/rover_power/share/ament_index/resource_index/packages
+[2.134s] symbolically linking /home/arghyasinha/rover_ws/build/rover_power/package.xml -> /home/arghyasinha/rover_ws/install/rover_power/share/rover_power
+[2.152s] Invoked command in '/home/arghyasinha/rover_ws/build/rover_power' returned '0': PYTHONPATH=/home/arghyasinha/rover_ws/build/rover_power/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/arghyasinha/rover_ws/build/rover_power/build --no-deps symlink_data

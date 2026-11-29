@@ -1,0 +1,206 @@
+[0.015s] Invoking command in '/home/arghyasinha/rover_ws/build/mars_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arghyasinha/rover_ws/src/rover_power/install/rover_power:/home/arghyasinha/rover_ws/install/rover_power:/home/arghyasinha/rover_ws/install/rover_nav:/opt/ros/jazzy /usr/bin/cmake --build /home/arghyasinha/rover_ws/build/mars_msgs -- -j2 -l2
+[0.078s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.308s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.316s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.441s] -- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.482s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.498s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.516s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.537s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.578s] -- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.586s] -- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[1.166s] -- Found ament_cmake_ros: 0.12.2 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[2.002s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.290s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.293s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[2.412s] -- Found PythonExtra: /usr/bin/python3  
+[3.284s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[3.594s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[3.659s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.662s] -- Configured cppcheck include dirs: 
+[3.662s] -- Configured cppcheck exclude dirs and/or files: 
+[3.667s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.667s] -- Configured 'flake8' exclude dirs and/or files: 
+[3.679s] -- Added test 'lint_cmake' to check CMake code style
+[3.691s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[3.724s] -- Added test 'uncrustify' to check C / C++ code style
+[3.726s] -- Configured uncrustify additional arguments: 
+[3.736s] -- Added test 'xmllint' to check XML markup files
+[3.747s] -- Configuring done (3.7s)
+[3.855s] -- Generating done (0.1s)
+[3.889s] -- Build files have been written to: /home/arghyasinha/rover_ws/build/mars_msgs
+[4.071s] [  2%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[4.366s] [  2%] Built target mars_msgs__rs
+[4.378s] [  5%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[4.678s] [  5%] Built target mars_msgs__rosidl_generator_type_description
+[4.703s] [  5%] Built target ament_cmake_python_symlink_mars_msgs
+[4.723s] [  8%] [34m[1mGenerating C code for ROS interfaces[0m
+[5.226s] [ 11%] [32mBuilding C object CMakeFiles/mars_msgs__rosidl_generator_c.dir/rosidl_generator_c/mars_msgs/msg/detail/rover_odometry__description.c.o[0m
+[5.321s] [ 14%] [32mBuilding C object CMakeFiles/mars_msgs__rosidl_generator_c.dir/rosidl_generator_c/mars_msgs/msg/detail/rover_odometry__functions.c.o[0m
+[5.393s] [ 17%] [32mBuilding C object CMakeFiles/mars_msgs__rosidl_generator_c.dir/rosidl_generator_c/mars_msgs/msg/detail/rover_odometry__type_support.c.o[0m
+[5.450s] [ 20%] [32m[1mLinking C shared library libmars_msgs__rosidl_generator_c.so[0m
+[5.501s] [ 20%] Built target mars_msgs__rosidl_generator_c
+[5.529s] [ 22%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[5.886s] [ 22%] Built target mars_msgs__cpp
+[6.325s] running egg_info
+[6.326s] creating mars_msgs.egg-info
+[6.346s] writing mars_msgs.egg-info/PKG-INFO
+[6.346s] writing dependency_links to mars_msgs.egg-info/dependency_links.txt
+[6.346s] writing top-level names to mars_msgs.egg-info/top_level.txt
+[6.346s] writing manifest file 'mars_msgs.egg-info/SOURCES.txt'
+[6.393s] reading manifest file 'mars_msgs.egg-info/SOURCES.txt'
+[6.394s] writing manifest file 'mars_msgs.egg-info/SOURCES.txt'
+[6.432s] [ 22%] Built target ament_cmake_python_build_mars_msgs_egg
+[6.439s] [ 25%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[6.893s] [ 28%] [32mBuilding CXX object CMakeFiles/mars_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mars_msgs/msg/detail/rover_odometry__type_support_c.cpp.o[0m
+[8.608s] [ 31%] [32m[1mLinking CXX shared library libmars_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[8.708s] [ 31%] Built target mars_msgs__rosidl_typesupport_fastrtps_c
+[8.714s] [ 34%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[9.176s] [ 37%] [32mBuilding CXX object CMakeFiles/mars_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mars_msgs/msg/detail/dds_fastrtps/rover_odometry__type_support.cpp.o[0m
+[10.111s] [ 40%] [32m[1mLinking CXX shared library libmars_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[10.191s] [ 40%] Built target mars_msgs__rosidl_typesupport_fastrtps_cpp
+[10.207s] [ 42%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[10.627s] [ 45%] [32mBuilding C object CMakeFiles/mars_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mars_msgs/msg/detail/rover_odometry__type_support.c.o[0m
+[10.743s] [ 48%] [32m[1mLinking C shared library libmars_msgs__rosidl_typesupport_introspection_c.so[0m
+[10.762s] [ 48%] Built target mars_msgs__rosidl_typesupport_introspection_c
+[10.769s] [ 51%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[11.024s] [ 54%] [32mBuilding CXX object CMakeFiles/mars_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mars_msgs/msg/rover_odometry__type_support.cpp.o[0m
+[11.118s] [ 57%] [32m[1mLinking CXX shared library libmars_msgs__rosidl_typesupport_c.so[0m
+[11.213s] [ 57%] Built target mars_msgs__rosidl_typesupport_c
+[11.227s] [ 60%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[11.622s] [ 62%] [32mBuilding CXX object CMakeFiles/mars_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mars_msgs/msg/detail/rover_odometry__type_support.cpp.o[0m
+[12.109s] [ 65%] [32m[1mLinking CXX shared library libmars_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[12.154s] [ 65%] Built target mars_msgs__rosidl_typesupport_introspection_cpp
+[12.161s] [ 68%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[12.413s] [ 71%] [32mBuilding CXX object CMakeFiles/mars_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mars_msgs/msg/rover_odometry__type_support.cpp.o[0m
+[12.830s] [ 74%] [32m[1mLinking CXX shared library libmars_msgs__rosidl_typesupport_cpp.so[0m
+[12.922s] [ 74%] Built target mars_msgs__rosidl_typesupport_cpp
+[12.956s] [ 74%] Built target mars_msgs
+[12.974s] [ 77%] [34m[1mGenerating Python code for ROS interfaces[0m
+[13.450s] [ 77%] Built target mars_msgs__py
+[13.487s] [ 80%] [32mBuilding C object CMakeFiles/mars_msgs__rosidl_generator_py.dir/rosidl_generator_py/mars_msgs/msg/_rover_odometry_s.c.o[0m
+[13.769s] [ 82%] [32m[1mLinking C shared library libmars_msgs__rosidl_generator_py.so[0m
+[13.842s] [ 82%] Built target mars_msgs__rosidl_generator_py
+[13.866s] [ 85%] [32mBuilding C object CMakeFiles/mars_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/mars_msgs/_mars_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[14.037s] [ 88%] [32m[1mLinking C shared module rosidl_generator_py/mars_msgs/mars_msgs_s__rosidl_typesupport_fastrtps_c.so[0m
+[14.091s] [ 88%] Built target mars_msgs_s__rosidl_typesupport_fastrtps_c
+[14.115s] [ 91%] [32mBuilding C object CMakeFiles/mars_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/mars_msgs/_mars_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[14.274s] [ 94%] [32m[1mLinking C shared module rosidl_generator_py/mars_msgs/mars_msgs_s__rosidl_typesupport_introspection_c.so[0m
+[14.323s] [ 94%] Built target mars_msgs_s__rosidl_typesupport_introspection_c
+[14.346s] [ 97%] [32mBuilding C object CMakeFiles/mars_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/mars_msgs/_mars_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[14.489s] [100%] [32m[1mLinking C shared module rosidl_generator_py/mars_msgs/mars_msgs_s__rosidl_typesupport_c.so[0m
+[14.515s] [100%] Built target mars_msgs_s__rosidl_typesupport_c
+[14.528s] Invoked command in '/home/arghyasinha/rover_ws/build/mars_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arghyasinha/rover_ws/src/rover_power/install/rover_power:/home/arghyasinha/rover_ws/install/rover_power:/home/arghyasinha/rover_ws/install/rover_nav:/opt/ros/jazzy /usr/bin/cmake --build /home/arghyasinha/rover_ws/build/mars_msgs -- -j2 -l2
+[14.541s] Invoking command in '/home/arghyasinha/rover_ws/build/mars_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arghyasinha/rover_ws/src/rover_power/install/rover_power:/home/arghyasinha/rover_ws/install/rover_power:/home/arghyasinha/rover_ws/install/rover_nav:/opt/ros/jazzy /usr/bin/cmake --install /home/arghyasinha/rover_ws/build/mars_msgs
+[14.550s] -- Install configuration: ""
+[14.551s] -- Execute custom install script
+[14.552s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/share/ament_index/resource_index/rosidl_interfaces/mars_msgs
+[14.556s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/msg/RoverOdometry.json
+[14.561s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/include/mars_msgs/mars_msgs/msg/detail/rover_odometry__functions.h
+[14.565s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/include/mars_msgs/mars_msgs/msg/detail/rover_odometry__struct.h
+[14.570s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/include/mars_msgs/mars_msgs/msg/detail/rover_odometry__type_support.h
+[14.575s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/include/mars_msgs/mars_msgs/msg/rosidl_generator_c__visibility_control.h
+[14.579s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/include/mars_msgs/mars_msgs/msg/rover_odometry.h
+[14.584s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/environment/library_path.sh
+[14.589s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/environment/library_path.dsv
+[14.594s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/include/mars_msgs/mars_msgs/msg/detail/rover_odometry__rosidl_typesupport_fastrtps_c.h
+[14.598s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/include/mars_msgs/mars_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[14.603s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/include/mars_msgs/mars_msgs/msg/detail/rover_odometry__builder.hpp
+[14.609s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/include/mars_msgs/mars_msgs/msg/detail/rover_odometry__struct.hpp
+[14.613s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/include/mars_msgs/mars_msgs/msg/detail/rover_odometry__traits.hpp
+[14.617s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/include/mars_msgs/mars_msgs/msg/detail/rover_odometry__type_support.hpp
+[14.623s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/include/mars_msgs/mars_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[14.629s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/include/mars_msgs/mars_msgs/msg/rover_odometry.hpp
+[14.633s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/include/mars_msgs/mars_msgs/msg/detail/rover_odometry__rosidl_typesupport_fastrtps_cpp.hpp
+[14.639s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/include/mars_msgs/mars_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[14.645s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/include/mars_msgs/mars_msgs/msg/detail/rover_odometry__rosidl_typesupport_introspection_c.h
+[14.649s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/include/mars_msgs/mars_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[14.654s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/include/mars_msgs/mars_msgs/msg/detail/rover_odometry__rosidl_typesupport_introspection_cpp.hpp
+[14.660s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/environment/pythonpath.sh
+[14.666s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/environment/pythonpath.dsv
+[14.679s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages/mars_msgs-0.0.0-py3.12.egg-info/PKG-INFO
+[14.687s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages/mars_msgs-0.0.0-py3.12.egg-info/SOURCES.txt
+[14.696s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages/mars_msgs-0.0.0-py3.12.egg-info/dependency_links.txt
+[14.704s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages/mars_msgs-0.0.0-py3.12.egg-info/top_level.txt
+[14.710s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages/mars_msgs/__init__.py
+[14.718s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages/mars_msgs/_mars_msgs_s.ep.rosidl_typesupport_c.c
+[14.727s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages/mars_msgs/_mars_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[14.735s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages/mars_msgs/_mars_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[14.741s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages/mars_msgs/mars_msgs_s__rosidl_typesupport_c.so
+[14.746s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages/mars_msgs/mars_msgs_s__rosidl_typesupport_fastrtps_c.so
+[14.752s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages/mars_msgs/mars_msgs_s__rosidl_typesupport_introspection_c.so
+[14.770s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages/mars_msgs/msg/__init__.py
+[14.779s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages/mars_msgs/msg/_rover_odometry.py
+[14.783s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages/mars_msgs/msg/_rover_odometry_s.c
+[14.789s] -- Up-to-date symlink: /home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages/mars_msgs/mars_msgs_s__rosidl_typesupport_fastrtps_c.so
+[14.790s] -- Up-to-date symlink: /home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages/mars_msgs/mars_msgs_s__rosidl_typesupport_introspection_c.so
+[14.790s] -- Up-to-date symlink: /home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages/mars_msgs/mars_msgs_s__rosidl_typesupport_c.so
+[14.791s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/rust/Cargo.toml
+[14.795s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/rust/build.rs
+[14.800s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/rust/src/lib.rs
+[14.806s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/rust/src/msg.rs
+[14.818s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/rust/src/msg/rmw.rs
+[14.822s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/msg/RoverOdometry.idl
+[14.827s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/msg/RoverOdometry.msg
+[14.832s] -- Up-to-date symlink: /home/arghyasinha/rover_ws/install/mars_msgs/share/ament_index/resource_index/package_run_dependencies/mars_msgs
+[14.834s] -- Up-to-date symlink: /home/arghyasinha/rover_ws/install/mars_msgs/share/ament_index/resource_index/parent_prefix_path/mars_msgs
+[14.834s] -- Up-to-date symlink: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/environment/ament_prefix_path.sh
+[14.834s] -- Up-to-date symlink: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/environment/ament_prefix_path.dsv
+[14.834s] -- Up-to-date symlink: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/environment/path.sh
+[14.834s] -- Up-to-date symlink: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/environment/path.dsv
+[14.836s] -- Up-to-date symlink: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/local_setup.bash
+[14.836s] -- Up-to-date symlink: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/local_setup.sh
+[14.836s] -- Up-to-date symlink: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/local_setup.zsh
+[14.836s] -- Up-to-date symlink: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/local_setup.dsv
+[14.836s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/package.dsv
+[14.846s] -- Up-to-date symlink: /home/arghyasinha/rover_ws/install/mars_msgs/share/ament_index/resource_index/packages/mars_msgs
+[14.846s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/rosidl_cmake-extras.cmake
+[14.855s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[14.869s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[14.885s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[14.895s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[14.904s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[14.915s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[14.926s] -- Symlinking: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[14.938s] -- Up-to-date symlink: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/mars_msgsConfig.cmake
+[14.938s] -- Up-to-date symlink: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/mars_msgsConfig-version.cmake
+[14.938s] -- Up-to-date symlink: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/package.xml
+[14.941s] -- Installing: /home/arghyasinha/rover_ws/install/mars_msgs/lib/libmars_msgs__rosidl_generator_c.so
+[14.941s] -- Set non-toolchain portion of runtime path of "/home/arghyasinha/rover_ws/install/mars_msgs/lib/libmars_msgs__rosidl_generator_c.so" to ""
+[14.941s] -- Installing: /home/arghyasinha/rover_ws/install/mars_msgs/lib/libmars_msgs__rosidl_typesupport_fastrtps_c.so
+[14.941s] -- Set non-toolchain portion of runtime path of "/home/arghyasinha/rover_ws/install/mars_msgs/lib/libmars_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[14.941s] -- Installing: /home/arghyasinha/rover_ws/install/mars_msgs/lib/libmars_msgs__rosidl_typesupport_fastrtps_cpp.so
+[14.942s] -- Set non-toolchain portion of runtime path of "/home/arghyasinha/rover_ws/install/mars_msgs/lib/libmars_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[14.942s] -- Installing: /home/arghyasinha/rover_ws/install/mars_msgs/lib/libmars_msgs__rosidl_typesupport_introspection_c.so
+[14.945s] -- Set non-toolchain portion of runtime path of "/home/arghyasinha/rover_ws/install/mars_msgs/lib/libmars_msgs__rosidl_typesupport_introspection_c.so" to ""
+[14.945s] -- Installing: /home/arghyasinha/rover_ws/install/mars_msgs/lib/libmars_msgs__rosidl_typesupport_c.so
+[14.945s] -- Set non-toolchain portion of runtime path of "/home/arghyasinha/rover_ws/install/mars_msgs/lib/libmars_msgs__rosidl_typesupport_c.so" to ""
+[14.945s] -- Installing: /home/arghyasinha/rover_ws/install/mars_msgs/lib/libmars_msgs__rosidl_typesupport_introspection_cpp.so
+[14.945s] -- Set non-toolchain portion of runtime path of "/home/arghyasinha/rover_ws/install/mars_msgs/lib/libmars_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[14.945s] -- Installing: /home/arghyasinha/rover_ws/install/mars_msgs/lib/libmars_msgs__rosidl_typesupport_cpp.so
+[14.945s] -- Set non-toolchain portion of runtime path of "/home/arghyasinha/rover_ws/install/mars_msgs/lib/libmars_msgs__rosidl_typesupport_cpp.so" to ""
+[15.033s] Listing '/home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages/mars_msgs'...
+[15.033s] Compiling '/home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages/mars_msgs/__init__.py'...
+[15.033s] Listing '/home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages/mars_msgs/msg'...
+[15.033s] Compiling '/home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages/mars_msgs/msg/__init__.py'...
+[15.033s] Compiling '/home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages/mars_msgs/msg/_rover_odometry.py'...
+[15.047s] -- Installing: /home/arghyasinha/rover_ws/install/mars_msgs/lib/libmars_msgs__rosidl_generator_py.so
+[15.047s] -- Set non-toolchain portion of runtime path of "/home/arghyasinha/rover_ws/install/mars_msgs/lib/libmars_msgs__rosidl_generator_py.so" to ""
+[15.048s] -- Installing: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/export_mars_msgs__rosidl_generator_cExport.cmake
+[15.048s] -- Installing: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/export_mars_msgs__rosidl_generator_cExport-noconfig.cmake
+[15.048s] -- Installing: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/export_mars_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[15.048s] -- Installing: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/export_mars_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[15.048s] -- Installing: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/export_mars_msgs__rosidl_generator_cppExport.cmake
+[15.048s] -- Installing: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/export_mars_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[15.048s] -- Installing: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/export_mars_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[15.049s] -- Installing: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/mars_msgs__rosidl_typesupport_introspection_cExport.cmake
+[15.049s] -- Installing: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/mars_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[15.049s] -- Installing: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/mars_msgs__rosidl_typesupport_cExport.cmake
+[15.056s] -- Installing: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/mars_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[15.056s] -- Installing: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/mars_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[15.056s] -- Installing: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/mars_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[15.057s] -- Installing: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/mars_msgs__rosidl_typesupport_cppExport.cmake
+[15.057s] -- Installing: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/mars_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[15.059s] -- Installing: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/export_mars_msgs__rosidl_generator_pyExport.cmake
+[15.059s] -- Installing: /home/arghyasinha/rover_ws/install/mars_msgs/share/mars_msgs/cmake/export_mars_msgs__rosidl_generator_pyExport-noconfig.cmake
+[15.068s] Invoked command in '/home/arghyasinha/rover_ws/build/mars_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arghyasinha/rover_ws/src/rover_power/install/rover_power:/home/arghyasinha/rover_ws/install/rover_power:/home/arghyasinha/rover_ws/install/rover_nav:/opt/ros/jazzy /usr/bin/cmake --install /home/arghyasinha/rover_ws/build/mars_msgs

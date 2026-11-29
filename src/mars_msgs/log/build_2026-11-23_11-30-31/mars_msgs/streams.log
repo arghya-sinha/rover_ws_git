@@ -1,0 +1,91 @@
+[0.019s] Invoking command in '/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arghyasinha/rover_ws/src/rover_power/install/rover_power:/home/arghyasinha/rover_ws/install/rover_power:/home/arghyasinha/rover_ws/install/rover_nav:/opt/ros/jazzy /usr/bin/cmake /home/arghyasinha/rover_ws/src/mars_msgs -DCMAKE_INSTALL_PREFIX=/home/arghyasinha/rover_ws/src/mars_msgs/install/mars_msgs
+[1.767s] -- The C compiler identification is GNU 13.3.0
+[3.253s] -- The CXX compiler identification is GNU 13.3.0
+[3.333s] -- Detecting C compiler ABI info
+[3.788s] -- Detecting C compiler ABI info - done
+[3.800s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.805s] -- Detecting C compile features
+[3.813s] -- Detecting C compile features - done
+[3.826s] -- Detecting CXX compiler ABI info
+[4.242s] -- Detecting CXX compiler ABI info - done
+[4.249s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.249s] -- Detecting CXX compile features
+[4.250s] -- Detecting CXX compile features - done
+[4.260s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[4.400s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[4.564s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[4.913s] -- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[4.984s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[5.007s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[5.047s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.087s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.157s] -- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[5.183s] -- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[6.447s] -- Found ament_cmake_ros: 0.12.2 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[7.781s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[8.294s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[8.300s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[8.512s] -- Found PythonExtra: /usr/bin/python3  
+[9.280s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[9.583s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[9.601s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[9.605s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs/rosidl_generator_c>;$<BUILD_INTERFACE:/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs/rosidl_typesupport_fastrtps_c>;$<BUILD_INTERFACE:/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs/rosidl_generator_cpp>;$<BUILD_INTERFACE:/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs/rosidl_typesupport_fastrtps_cpp>;$<BUILD_INTERFACE:/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs/rosidl_typesupport_introspection_c>;$<BUILD_INTERFACE:/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs/rosidl_typesupport_introspection_cpp>;/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs/rosidl_generator_c;/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs/rosidl_generator_py
+[9.605s] -- Configured cppcheck exclude dirs and/or files: 
+[9.608s] -- Added test 'flake8' to check Python code syntax and style conventions
+[9.608s] -- Configured 'flake8' exclude dirs and/or files: 
+[9.612s] -- Added test 'lint_cmake' to check CMake code style
+[9.615s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[9.623s] -- Added test 'uncrustify' to check C / C++ code style
+[9.624s] -- Configured uncrustify additional arguments: 
+[9.628s] -- Added test 'xmllint' to check XML markup files
+[9.657s] -- Configuring done (9.6s)
+[9.777s] -- Generating done (0.1s)
+[9.794s] -- Build files have been written to: /home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs
+[9.826s] Invoked command in '/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arghyasinha/rover_ws/src/rover_power/install/rover_power:/home/arghyasinha/rover_ws/install/rover_power:/home/arghyasinha/rover_ws/install/rover_nav:/opt/ros/jazzy /usr/bin/cmake /home/arghyasinha/rover_ws/src/mars_msgs -DCMAKE_INSTALL_PREFIX=/home/arghyasinha/rover_ws/src/mars_msgs/install/mars_msgs
+[9.834s] Invoking command in '/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arghyasinha/rover_ws/src/rover_power/install/rover_power:/home/arghyasinha/rover_ws/install/rover_power:/home/arghyasinha/rover_ws/install/rover_nav:/opt/ros/jazzy /usr/bin/cmake --build /home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs -- -j2 -l2
+[9.942s] [  2%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[10.344s] [  2%] Built target mars_msgs__rs
+[10.385s] [  5%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[10.684s] [  5%] Built target mars_msgs__rosidl_generator_type_description
+[10.701s] [  5%] Built target ament_cmake_python_copy_mars_msgs
+[10.706s] [  8%] [34m[1mGenerating C code for ROS interfaces[0m
+[11.166s] [ 11%] [32mBuilding C object CMakeFiles/mars_msgs__rosidl_generator_c.dir/rosidl_generator_c/mars_msgs/msg/detail/rover_odometry__description.c.o[0m
+[11.342s] [ 14%] [32mBuilding C object CMakeFiles/mars_msgs__rosidl_generator_c.dir/rosidl_generator_c/mars_msgs/msg/detail/rover_odometry__functions.c.o[0m
+[11.419s] [ 17%] [32mBuilding C object CMakeFiles/mars_msgs__rosidl_generator_c.dir/rosidl_generator_c/mars_msgs/msg/detail/rover_odometry__type_support.c.o[0m
+[11.454s] [ 20%] [32m[1mLinking C shared library libmars_msgs__rosidl_generator_c.so[0m
+[11.571s] [ 20%] Built target mars_msgs__rosidl_generator_c
+[11.591s] [ 22%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[11.962s] [ 22%] Built target mars_msgs__cpp
+[12.427s] running egg_info
+[12.428s] creating mars_msgs.egg-info
+[12.466s] writing mars_msgs.egg-info/PKG-INFO
+[12.466s] writing dependency_links to mars_msgs.egg-info/dependency_links.txt
+[12.466s] writing top-level names to mars_msgs.egg-info/top_level.txt
+[12.466s] writing manifest file 'mars_msgs.egg-info/SOURCES.txt'
+[12.543s] reading manifest file 'mars_msgs.egg-info/SOURCES.txt'
+[12.544s] writing manifest file 'mars_msgs.egg-info/SOURCES.txt'
+[12.599s] [ 22%] Built target ament_cmake_python_build_mars_msgs_egg
+[12.615s] [ 25%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[13.019s] [ 28%] [32mBuilding C object CMakeFiles/mars_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mars_msgs/msg/detail/rover_odometry__type_support.c.o[0m
+[13.080s] [ 31%] [32m[1mLinking C shared library libmars_msgs__rosidl_typesupport_introspection_c.so[0m
+[13.130s] [ 31%] Built target mars_msgs__rosidl_typesupport_introspection_c
+[13.141s] [ 34%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[13.569s] [ 37%] [32mBuilding CXX object CMakeFiles/mars_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mars_msgs/msg/rover_odometry__type_support.cpp.o[0m
+[13.678s] [ 40%] [32m[1mLinking CXX shared library libmars_msgs__rosidl_typesupport_c.so[0m
+[13.744s] [ 40%] Built target mars_msgs__rosidl_typesupport_c
+[13.751s] [ 42%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[14.132s] [ 45%] [32mBuilding CXX object CMakeFiles/mars_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mars_msgs/msg/detail/rover_odometry__type_support.cpp.o[0m
+[15.650s] [ 48%] [32m[1mLinking CXX shared library libmars_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[15.793s] [ 48%] Built target mars_msgs__rosidl_typesupport_introspection_cpp
+[15.810s] [ 51%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[16.206s] [ 54%] [32mBuilding CXX object CMakeFiles/mars_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mars_msgs/msg/rover_odometry__type_support.cpp.o[0m
+[16.672s] [ 57%] [32m[1mLinking CXX shared library libmars_msgs__rosidl_typesupport_cpp.so[0m
+[16.744s] [ 57%] Built target mars_msgs__rosidl_typesupport_cpp
+[16.751s] [ 60%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[17.179s] [ 62%] [32mBuilding CXX object CMakeFiles/mars_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mars_msgs/msg/detail/rover_odometry__type_support_c.cpp.o[0m
+[17.610s] gmake[2]: *** [CMakeFiles/mars_msgs__rosidl_typesupport_fastrtps_c.dir/build.make:156: CMakeFiles/mars_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mars_msgs/msg/detail/rover_odometry__type_support_c.cpp.o] Interrupt
+[17.611s] gmake[1]: *** [CMakeFiles/Makefile2:286: CMakeFiles/mars_msgs__rosidl_typesupport_fastrtps_c.dir/all] Interrupt
+[17.611s] gmake: *** wait: No child processes.  Stop.
+[17.611s] gmake: *** Waiting for unfinished jobs....
+[17.611s] gmake: *** wait: No child processes.  Stop.
+[17.630s] Invoked command in '/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs' returned '-2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arghyasinha/rover_ws/src/rover_power/install/rover_power:/home/arghyasinha/rover_ws/install/rover_power:/home/arghyasinha/rover_ws/install/rover_nav:/opt/ros/jazzy /usr/bin/cmake --build /home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs -- -j2 -l2

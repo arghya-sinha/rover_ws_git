@@ -1,0 +1,26 @@
+[5.945s] Invoking command in '/home/arghyasinha/rover_ws/src/rover_power': PYTHONPATH=/home/arghyasinha/rover_ws/build/rover_power/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages:/home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages:/home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages:/home/arghyasinha/rover_ws/install/rover_nav/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rover_power build --build-base /home/arghyasinha/rover_ws/build/rover_power/build install --record /home/arghyasinha/rover_ws/build/rover_power/install.log --install-scripts $base/lib/rover_power --single-version-externally-managed install_data
+[6.386s] running egg_info
+[6.403s] writing ../../build/rover_power/rover_power.egg-info/PKG-INFO
+[6.412s] writing dependency_links to ../../build/rover_power/rover_power.egg-info/dependency_links.txt
+[6.413s] writing entry points to ../../build/rover_power/rover_power.egg-info/entry_points.txt
+[6.413s] writing requirements to ../../build/rover_power/rover_power.egg-info/requires.txt
+[6.413s] writing top-level names to ../../build/rover_power/rover_power.egg-info/top_level.txt
+[6.481s] reading manifest file '../../build/rover_power/rover_power.egg-info/SOURCES.txt'
+[6.482s] writing manifest file '../../build/rover_power/rover_power.egg-info/SOURCES.txt'
+[6.482s] running build
+[6.483s] running build_py
+[6.483s] copying rover_power/power_node.py -> /home/arghyasinha/rover_ws/build/rover_power/build/lib/rover_power
+[6.485s] running install
+[6.492s] running install_lib
+[6.509s] copying /home/arghyasinha/rover_ws/build/rover_power/build/lib/rover_power/power_node.py -> /home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages/rover_power
+[6.509s] byte-compiling /home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages/rover_power/power_node.py to power_node.cpython-312.pyc
+[6.511s] running install_data
+[6.513s] running install_egg_info
+[6.540s] removing '/home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages/rover_power-0.0.0-py3.12.egg-info' (and everything under it)
+[6.545s] Copying ../../build/rover_power/rover_power.egg-info to /home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages/rover_power-0.0.0-py3.12.egg-info
+[6.547s] running install_scripts
+[6.721s] Installing health_node script to /home/arghyasinha/rover_ws/install/rover_power/lib/rover_power
+[6.722s] Installing monitor_node script to /home/arghyasinha/rover_ws/install/rover_power/lib/rover_power
+[6.723s] Installing power_node script to /home/arghyasinha/rover_ws/install/rover_power/lib/rover_power
+[6.724s] writing list of installed files to '/home/arghyasinha/rover_ws/build/rover_power/install.log'
+[6.784s] Invoked command in '/home/arghyasinha/rover_ws/src/rover_power' returned '0': PYTHONPATH=/home/arghyasinha/rover_ws/build/rover_power/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages:/home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages:/home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages:/home/arghyasinha/rover_ws/install/rover_nav/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rover_power build --build-base /home/arghyasinha/rover_ws/build/rover_power/build install --record /home/arghyasinha/rover_ws/build/rover_power/install.log --install-scripts $base/lib/rover_power --single-version-externally-managed install_data

@@ -1,0 +1,5 @@
+  File "/home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages/rover_power/power_node.py", line 9
+    self.pub = self.create_publisher(Float32MultiArray, /rover/power , 10)
+                                                        ^
+SyntaxError: invalid syntax
+

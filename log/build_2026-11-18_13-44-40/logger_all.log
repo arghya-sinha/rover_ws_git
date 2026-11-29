@@ -1,0 +1,159 @@
+[0.155s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'rover_power']
+[0.155s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=2, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['rover_power'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xfb62988e6c90>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xfb6298af71a0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xfb6298af71a0>>)
+[0.405s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.409s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.409s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.409s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.409s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.409s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.409s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/arghyasinha/rover_ws'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extensions ['ignore', 'ignore_ament_install']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extension 'ignore'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) ignored
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extensions ['ignore', 'ignore_ament_install']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extension 'ignore'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) ignored
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extensions ['ignore', 'ignore_ament_install']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extension 'ignore'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) ignored
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/mars_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/mars_msgs) by extension 'ignore'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/mars_msgs) by extension 'ignore_ament_install'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/mars_msgs) by extensions ['colcon_pkg']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/mars_msgs) by extension 'colcon_pkg'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/mars_msgs) by extensions ['colcon_meta']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/mars_msgs) by extension 'colcon_meta'
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(src/mars_msgs) by extensions ['ros']
+[0.440s] Level 1:colcon.colcon_core.package_identification:_identify(src/mars_msgs) by extension 'ros'
+[0.441s] DEBUG:colcon.colcon_core.package_identification:Package 'src/mars_msgs' with type 'ros.ament_cmake' and name 'mars_msgs'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_nav) by extensions ['ignore', 'ignore_ament_install']
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_nav) by extension 'ignore'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_nav) by extension 'ignore_ament_install'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_nav) by extensions ['colcon_pkg']
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_nav) by extension 'colcon_pkg'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_nav) by extensions ['colcon_meta']
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_nav) by extension 'colcon_meta'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_nav) by extensions ['ros']
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_nav) by extension 'ros'
+[0.441s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rover_nav' with type 'ros.ament_python' and name 'rover_nav'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_power) by extensions ['ignore', 'ignore_ament_install']
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_power) by extension 'ignore'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_power) by extension 'ignore_ament_install'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_power) by extensions ['colcon_pkg']
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_power) by extension 'colcon_pkg'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_power) by extensions ['colcon_meta']
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_power) by extension 'colcon_meta'
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_power) by extensions ['ros']
+[0.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/rover_power) by extension 'ros'
+[0.442s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rover_power' with type 'ros.ament_python' and name 'rover_power'
+[0.442s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.442s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.442s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.442s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.442s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.454s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'mars_msgs' in 'src/mars_msgs'
+[0.454s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'rover_nav' in 'src/rover_nav'
+[0.454s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.454s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.455s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /home/arghyasinha/rover_ws/install
+[0.456s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 288 installed packages in /opt/ros/jazzy
+[0.456s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.488s] Level 5:colcon.colcon_core.verb:set package 'rover_power' build argument 'cmake_args' from command line to 'None'
+[0.488s] Level 5:colcon.colcon_core.verb:set package 'rover_power' build argument 'cmake_target' from command line to 'None'
+[0.488s] Level 5:colcon.colcon_core.verb:set package 'rover_power' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.488s] Level 5:colcon.colcon_core.verb:set package 'rover_power' build argument 'cmake_clean_cache' from command line to 'False'
+[0.488s] Level 5:colcon.colcon_core.verb:set package 'rover_power' build argument 'cmake_clean_first' from command line to 'False'
+[0.488s] Level 5:colcon.colcon_core.verb:set package 'rover_power' build argument 'cmake_force_configure' from command line to 'False'
+[0.488s] Level 5:colcon.colcon_core.verb:set package 'rover_power' build argument 'ament_cmake_args' from command line to 'None'
+[0.488s] Level 5:colcon.colcon_core.verb:set package 'rover_power' build argument 'catkin_cmake_args' from command line to 'None'
+[0.488s] Level 5:colcon.colcon_core.verb:set package 'rover_power' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.488s] DEBUG:colcon.colcon_core.verb:Building package 'rover_power' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arghyasinha/rover_ws/build/rover_power', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arghyasinha/rover_ws/install/rover_power', 'merge_install': False, 'path': '/home/arghyasinha/rover_ws/src/rover_power', 'symlink_install': False, 'test_result_base': None}
+[0.488s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.494s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.494s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/arghyasinha/rover_ws/src/rover_power' with build type 'ament_python'
+[0.494s] Level 1:colcon.colcon_core.shell:create_environment_hook('rover_power', 'ament_prefix_path')
+[0.499s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.499s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arghyasinha/rover_ws/install/rover_power/share/rover_power/hook/ament_prefix_path.ps1'
+[0.499s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arghyasinha/rover_ws/install/rover_power/share/rover_power/hook/ament_prefix_path.dsv'
+[0.500s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arghyasinha/rover_ws/install/rover_power/share/rover_power/hook/ament_prefix_path.sh'
+[0.504s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.504s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.855s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/arghyasinha/rover_ws/src/rover_power'
+[0.855s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.855s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.455s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: build_ext, bdist_rpm, install_data, bdist_dumb, build_scripts, install_headers, upload_docs, check, install_lib, install_scripts, clean, dist_info, rotate, test, editable_wheel, symlink_data, saveopts, build, setopt, build_clib, register, egg_info, update_catalog, develop, init_catalog, compile_catalog, bdist_egg, upload, easy_install, build_py, install, bdist, install_egg_info, sdist, alias, extract_messages
+[1.458s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arghyasinha/rover_ws/src/rover_power': PYTHONPATH=/home/arghyasinha/rover_ws/build/rover_power/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rover_power build --build-base /home/arghyasinha/rover_ws/build/rover_power/build install --record /home/arghyasinha/rover_ws/build/rover_power/install.log --install-scripts $base/lib/rover_power --single-version-externally-managed install_data
+[1.843s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arghyasinha/rover_ws/src/rover_power' returned '0': PYTHONPATH=/home/arghyasinha/rover_ws/build/rover_power/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rover_power build --build-base /home/arghyasinha/rover_ws/build/rover_power/build install --record /home/arghyasinha/rover_ws/build/rover_power/install.log --install-scripts $base/lib/rover_power --single-version-externally-managed install_data
+[1.849s] Level 1:colcon.colcon_core.environment:checking '/home/arghyasinha/rover_ws/install/rover_power' for CMake module files
+[1.849s] Level 1:colcon.colcon_core.environment:checking '/home/arghyasinha/rover_ws/install/rover_power' for CMake config files
+[1.850s] Level 1:colcon.colcon_core.environment:checking '/home/arghyasinha/rover_ws/install/rover_power/lib'
+[1.850s] Level 1:colcon.colcon_core.environment:checking '/home/arghyasinha/rover_ws/install/rover_power/bin'
+[1.850s] Level 1:colcon.colcon_core.environment:checking '/home/arghyasinha/rover_ws/install/rover_power/lib/pkgconfig/rover_power.pc'
+[1.850s] Level 1:colcon.colcon_core.environment:checking '/home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages'
+[1.850s] Level 1:colcon.colcon_core.shell:create_environment_hook('rover_power', 'pythonpath')
+[1.850s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arghyasinha/rover_ws/install/rover_power/share/rover_power/hook/pythonpath.ps1'
+[1.851s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arghyasinha/rover_ws/install/rover_power/share/rover_power/hook/pythonpath.dsv'
+[1.851s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arghyasinha/rover_ws/install/rover_power/share/rover_power/hook/pythonpath.sh'
+[1.851s] Level 1:colcon.colcon_core.environment:checking '/home/arghyasinha/rover_ws/install/rover_power/bin'
+[1.853s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rover_power)
+[1.853s] INFO:colcon.colcon_core.shell:Creating package script '/home/arghyasinha/rover_ws/install/rover_power/share/rover_power/package.ps1'
+[1.854s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arghyasinha/rover_ws/install/rover_power/share/rover_power/package.dsv'
+[1.856s] INFO:colcon.colcon_core.shell:Creating package script '/home/arghyasinha/rover_ws/install/rover_power/share/rover_power/package.sh'
+[1.857s] INFO:colcon.colcon_core.shell:Creating package script '/home/arghyasinha/rover_ws/install/rover_power/share/rover_power/package.bash'
+[1.857s] INFO:colcon.colcon_core.shell:Creating package script '/home/arghyasinha/rover_ws/install/rover_power/share/rover_power/package.zsh'
+[1.857s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arghyasinha/rover_ws/install/rover_power/share/colcon-core/packages/rover_power)
+[1.858s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.858s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.858s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.858s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.868s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.868s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.868s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.892s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.892s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/arghyasinha/rover_ws/install/local_setup.ps1'
+[1.893s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/arghyasinha/rover_ws/install/_local_setup_util_ps1.py'
+[1.894s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/arghyasinha/rover_ws/install/setup.ps1'
+[1.895s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/arghyasinha/rover_ws/install/local_setup.sh'
+[1.897s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/arghyasinha/rover_ws/install/_local_setup_util_sh.py'
+[1.898s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/arghyasinha/rover_ws/install/setup.sh'
+[1.900s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/arghyasinha/rover_ws/install/local_setup.bash'
+[1.900s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/arghyasinha/rover_ws/install/setup.bash'
+[1.901s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/arghyasinha/rover_ws/install/local_setup.zsh'
+[1.901s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/arghyasinha/rover_ws/install/setup.zsh'

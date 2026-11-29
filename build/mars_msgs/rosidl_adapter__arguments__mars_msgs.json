@@ -1,0 +1,6 @@
+{
+  "package_name": "mars_msgs",
+  "non_idl_tuples": [
+    "/home/arghyasinha/rover_ws/src/mars_msgs:msg/RoverOdometry.msg"
+  ]
+}

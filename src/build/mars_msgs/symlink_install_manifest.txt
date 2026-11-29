@@ -1,0 +1,15 @@
+/home/arghyasinha/rover_ws/src/install/mars_msgs/share/ament_index/resource_index/package_run_dependencies/mars_msgs
+/home/arghyasinha/rover_ws/src/install/mars_msgs/share/ament_index/resource_index/parent_prefix_path/mars_msgs
+/home/arghyasinha/rover_ws/src/install/mars_msgs/share/mars_msgs/environment/ament_prefix_path.sh
+/home/arghyasinha/rover_ws/src/install/mars_msgs/share/mars_msgs/environment/ament_prefix_path.dsv
+/home/arghyasinha/rover_ws/src/install/mars_msgs/share/mars_msgs/environment/path.sh
+/home/arghyasinha/rover_ws/src/install/mars_msgs/share/mars_msgs/environment/path.dsv
+/home/arghyasinha/rover_ws/src/install/mars_msgs/share/mars_msgs/local_setup.bash
+/home/arghyasinha/rover_ws/src/install/mars_msgs/share/mars_msgs/local_setup.sh
+/home/arghyasinha/rover_ws/src/install/mars_msgs/share/mars_msgs/local_setup.zsh
+/home/arghyasinha/rover_ws/src/install/mars_msgs/share/mars_msgs/local_setup.dsv
+/home/arghyasinha/rover_ws/src/install/mars_msgs/share/mars_msgs/package.dsv
+/home/arghyasinha/rover_ws/src/install/mars_msgs/share/ament_index/resource_index/packages/mars_msgs
+/home/arghyasinha/rover_ws/src/install/mars_msgs/share/mars_msgs/cmake/mars_msgsConfig.cmake
+/home/arghyasinha/rover_ws/src/install/mars_msgs/share/mars_msgs/cmake/mars_msgsConfig-version.cmake
+/home/arghyasinha/rover_ws/src/install/mars_msgs/share/mars_msgs/package.xml

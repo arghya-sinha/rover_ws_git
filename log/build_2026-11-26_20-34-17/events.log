@@ -1,0 +1,54 @@
+[0.000000] (-) TimerEvent: {}
+[0.000997] (-) JobUnselected: {'identifier': 'mars_msgs'}
+[0.001030] (-) JobUnselected: {'identifier': 'rover_power'}
+[0.001044] (rover_nav) JobQueued: {'identifier': 'rover_nav', 'dependencies': OrderedDict({'mars_msgs': '/home/arghyasinha/rover_ws/install/mars_msgs'})}
+[0.001066] (rover_nav) JobStarted: {'identifier': 'rover_nav'}
+[0.100856] (-) TimerEvent: {}
+[0.201589] (-) TimerEvent: {}
+[0.302782] (-) TimerEvent: {}
+[0.405813] (-) TimerEvent: {}
+[0.506709] (-) TimerEvent: {}
+[0.610890] (-) TimerEvent: {}
+[0.711481] (-) TimerEvent: {}
+[0.813841] (-) TimerEvent: {}
+[0.914276] (-) TimerEvent: {}
+[1.014782] (-) TimerEvent: {}
+[1.115235] (-) TimerEvent: {}
+[1.217029] (-) TimerEvent: {}
+[1.317805] (-) TimerEvent: {}
+[1.419721] (-) TimerEvent: {}
+[1.521811] (-) TimerEvent: {}
+[1.567386] (rover_nav) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/rover_nav', 'build', '--build-base', '/home/arghyasinha/rover_ws/build/rover_nav/build', 'install', '--record', '/home/arghyasinha/rover_ws/build/rover_nav/install.log', '--install-scripts', '$base/lib/rover_nav', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/arghyasinha/rover_ws/src/rover_nav', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'USER': 'arghyasinha', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'LIBGL_ALWAYS_SOFTWARE': '1', 'LD_LIBRARY_PATH': '/home/arghyasinha/rover_ws/install/mars_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arghyasinha', 'OLDPWD': '/home/arghyasinha', 'TERMINFO': '/home/arghyasinha/.local/kitty.app/lib/kitty/terminfo', 'DESKTOP_SESSION': 'ubuntu', 'KITTY_INSTALLATION_DIR': '/home/arghyasinha/.local/kitty.app/lib/kitty', 'GIO_LAUNCHED_DESKTOP_FILE': '/home/arghyasinha/.local/share/applications/kitty.desktop', 'GTK_MODULES': 'gail:atk-bridge', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'MANAGERPID': '1600', 'KITTY_PID': '2598', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'SYSTEMD_EXEC_PID': '1780', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '2598', 'COLORTERM': 'truecolor', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'COLCON_PREFIX_PATH': '/home/arghyasinha/rover_ws/install', 'LOGNAME': 'arghyasinha', '_': '/usr/bin/colcon', 'JOURNAL_STREAM': '8:16374', 'XDG_SESSION_CLASS': 'user', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'ROS_VERSION': '2', 'USERNAME': 'arghyasinha', 'TERM': 'xterm-kitty', 'KITTY_PUBLIC_KEY': '1:7_u<(oS)iY=SQtxaCn2yI4&ov#zrZ(CWC0C&9{IK', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/home/arghyasinha/.local/kitty.app/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/arghyasmacneo:@/tmp/.ICE-unix/1736,unix/arghyasmacneo:/tmp/.ICE-unix/1736', 'INVOCATION_ID': 'dad07e5ca5f545068e507099099dea5b', 'XDG_RUNTIME_DIR': '/run/user/1000', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'DESKTOP_STARTUP_ID': 'gnome-shell/kitty/1780-0-arghyasmacneo_TIME247384', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XMODIFIERS': '@im=ibus', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.IFUAZ3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/arghyasinha/rover_ws/install/rover_power:/home/arghyasinha/rover_ws/install/rover_nav:/home/arghyasinha/rover_ws/install/mars_msgs:/opt/ros/jazzy', 'SHELL': '/usr/bin/zsh', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'KITTY_WINDOW_ID': '2', 'GALLIUM_DRIVER': 'llvmpipe', 'GJS_DEBUG_OUTPUT': 'stderr', 'QT_IM_MODULE': 'ibus', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'LC_ALL': 'en_US.UTF-8', 'PWD': '/home/arghyasinha/rover_ws/build/rover_nav', 'QT_QPA_PLATFORM': 'xcb', 'XDG_DATA_DIRS': '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arghyasinha/rover_ws/build/rover_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arghyasinha/rover_ws/install/rover_nav/lib/python3.12/site-packages:/home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages:/home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages:/home/arghyasinha/rover_ws/install/rover_nav/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'MANPATH': '/home/arghyasinha/.local/kitty.app/share/man:', 'CMAKE_PREFIX_PATH': '/home/arghyasinha/rover_ws/install/mars_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[1.621981] (-) TimerEvent: {}
+[1.722388] (-) TimerEvent: {}
+[1.823828] (-) TimerEvent: {}
+[1.911766] (rover_nav) StdoutLine: {'line': b'running egg_info\n'}
+[1.923968] (-) TimerEvent: {}
+[1.926641] (rover_nav) StdoutLine: {'line': b'writing ../../build/rover_nav/rover_nav.egg-info/PKG-INFO\n'}
+[1.926751] (rover_nav) StdoutLine: {'line': b'writing dependency_links to ../../build/rover_nav/rover_nav.egg-info/dependency_links.txt\n'}
+[1.926810] (rover_nav) StdoutLine: {'line': b'writing entry points to ../../build/rover_nav/rover_nav.egg-info/entry_points.txt\n'}
+[1.926863] (rover_nav) StdoutLine: {'line': b'writing requirements to ../../build/rover_nav/rover_nav.egg-info/requires.txt\n'}
+[1.927226] (rover_nav) StdoutLine: {'line': b'writing top-level names to ../../build/rover_nav/rover_nav.egg-info/top_level.txt\n'}
+[1.958075] (rover_nav) StdoutLine: {'line': b"reading manifest file '../../build/rover_nav/rover_nav.egg-info/SOURCES.txt'\n"}
+[1.959000] (rover_nav) StdoutLine: {'line': b"writing manifest file '../../build/rover_nav/rover_nav.egg-info/SOURCES.txt'\n"}
+[1.959289] (rover_nav) StdoutLine: {'line': b'running build\n'}
+[1.960857] (rover_nav) StdoutLine: {'line': b'running build_py\n'}
+[1.961058] (rover_nav) StdoutLine: {'line': b'copying rover_nav/odom_node.py -> /home/arghyasinha/rover_ws/build/rover_nav/build/lib/rover_nav\n'}
+[1.961121] (rover_nav) StdoutLine: {'line': b'running install\n'}
+[1.967702] (rover_nav) StdoutLine: {'line': b'running install_lib\n'}
+[1.981145] (rover_nav) StdoutLine: {'line': b'copying /home/arghyasinha/rover_ws/build/rover_nav/build/lib/rover_nav/odom_node.py -> /home/arghyasinha/rover_ws/install/rover_nav/lib/python3.12/site-packages/rover_nav\n'}
+[1.982034] (rover_nav) StdoutLine: {'line': b'byte-compiling /home/arghyasinha/rover_ws/install/rover_nav/lib/python3.12/site-packages/rover_nav/odom_node.py to odom_node.cpython-312.pyc\n'}
+[1.984019] (rover_nav) StdoutLine: {'line': b'running install_data\n'}
+[1.984863] (rover_nav) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.004378] (rover_nav) StdoutLine: {'line': b"removing '/home/arghyasinha/rover_ws/install/rover_nav/lib/python3.12/site-packages/rover_nav-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[2.006838] (rover_nav) StdoutLine: {'line': b'Copying ../../build/rover_nav/rover_nav.egg-info to /home/arghyasinha/rover_ws/install/rover_nav/lib/python3.12/site-packages/rover_nav-0.0.0-py3.12.egg-info\n'}
+[2.007784] (rover_nav) StdoutLine: {'line': b'running install_scripts\n'}
+[2.024150] (-) TimerEvent: {}
+[2.126147] (-) TimerEvent: {}
+[2.162899] (rover_nav) StdoutLine: {'line': b'Installing drive_node script to /home/arghyasinha/rover_ws/install/rover_nav/lib/rover_nav\n'}
+[2.163010] (rover_nav) StdoutLine: {'line': b'Installing odom_node script to /home/arghyasinha/rover_ws/install/rover_nav/lib/rover_nav\n'}
+[2.163052] (rover_nav) StdoutLine: {'line': b"writing list of installed files to '/home/arghyasinha/rover_ws/build/rover_nav/install.log'\n"}
+[2.218952] (rover_nav) CommandEnded: {'returncode': 0}
+[2.226352] (-) TimerEvent: {}
+[2.232173] (rover_nav) JobEnded: {'identifier': 'rover_nav', 'rc': 0}
+[2.232360] (-) EventReactorShutdown: {}

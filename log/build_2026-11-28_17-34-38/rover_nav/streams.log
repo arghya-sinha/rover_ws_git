@@ -1,0 +1,23 @@
+[1.950s] Invoking command in '/home/arghyasinha/rover_ws/src/rover_nav': CMAKE_PREFIX_PATH=/home/arghyasinha/rover_ws/install/mars_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor LD_LIBRARY_PATH=/home/arghyasinha/rover_ws/install/mars_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/arghyasinha/rover_ws/build/rover_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arghyasinha/rover_ws/install/rover_nav/lib/python3.12/site-packages:/home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages:/home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages:/home/arghyasinha/rover_ws/install/rover_nav/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rover_nav build --build-base /home/arghyasinha/rover_ws/build/rover_nav/build install --record /home/arghyasinha/rover_ws/build/rover_nav/install.log --install-scripts $base/lib/rover_nav --single-version-externally-managed install_data
+[2.464s] running egg_info
+[2.496s] writing ../../build/rover_nav/rover_nav.egg-info/PKG-INFO
+[2.498s] writing dependency_links to ../../build/rover_nav/rover_nav.egg-info/dependency_links.txt
+[2.498s] writing entry points to ../../build/rover_nav/rover_nav.egg-info/entry_points.txt
+[2.498s] writing requirements to ../../build/rover_nav/rover_nav.egg-info/requires.txt
+[2.498s] writing top-level names to ../../build/rover_nav/rover_nav.egg-info/top_level.txt
+[2.639s] reading manifest file '../../build/rover_nav/rover_nav.egg-info/SOURCES.txt'
+[2.644s] writing manifest file '../../build/rover_nav/rover_nav.egg-info/SOURCES.txt'
+[2.645s] running build
+[2.645s] running build_py
+[2.645s] running install
+[2.670s] running install_lib
+[2.718s] running install_data
+[2.719s] copying launch/nav.launch.py -> /home/arghyasinha/rover_ws/install/rover_nav/share/rover_nav/launch
+[2.719s] running install_egg_info
+[2.759s] removing '/home/arghyasinha/rover_ws/install/rover_nav/lib/python3.12/site-packages/rover_nav-0.0.0-py3.12.egg-info' (and everything under it)
+[2.759s] Copying ../../build/rover_nav/rover_nav.egg-info to /home/arghyasinha/rover_ws/install/rover_nav/lib/python3.12/site-packages/rover_nav-0.0.0-py3.12.egg-info
+[2.764s] running install_scripts
+[2.953s] Installing drive_node script to /home/arghyasinha/rover_ws/install/rover_nav/lib/rover_nav
+[2.954s] Installing odom_node script to /home/arghyasinha/rover_ws/install/rover_nav/lib/rover_nav
+[2.955s] writing list of installed files to '/home/arghyasinha/rover_ws/build/rover_nav/install.log'
+[2.987s] Invoked command in '/home/arghyasinha/rover_ws/src/rover_nav' returned '0': CMAKE_PREFIX_PATH=/home/arghyasinha/rover_ws/install/mars_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor LD_LIBRARY_PATH=/home/arghyasinha/rover_ws/install/mars_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/arghyasinha/rover_ws/build/rover_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arghyasinha/rover_ws/install/rover_nav/lib/python3.12/site-packages:/home/arghyasinha/rover_ws/install/mars_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages:/home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages:/home/arghyasinha/rover_ws/install/rover_nav/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rover_nav build --build-base /home/arghyasinha/rover_ws/build/rover_nav/build install --record /home/arghyasinha/rover_ws/build/rover_nav/install.log --install-scripts $base/lib/rover_nav --single-version-externally-managed install_data

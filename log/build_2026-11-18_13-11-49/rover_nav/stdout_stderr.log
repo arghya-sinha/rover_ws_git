@@ -1,0 +1,27 @@
+running develop
+Removing /home/arghyasinha/rover_ws/install/rover_nav/lib/python3.12/site-packages/rover-nav.egg-link (link to .)
+running egg_info
+writing ../../build/rover_nav/rover_nav.egg-info/PKG-INFO
+writing dependency_links to ../../build/rover_nav/rover_nav.egg-info/dependency_links.txt
+writing requirements to ../../build/rover_nav/rover_nav.egg-info/requires.txt
+writing top-level names to ../../build/rover_nav/rover_nav.egg-info/top_level.txt
+reading manifest file '../../build/rover_nav/rover_nav.egg-info/SOURCES.txt'
+writing manifest file '../../build/rover_nav/rover_nav.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/arghyasinha/rover_ws/build/rover_nav/build
+creating /home/arghyasinha/rover_ws/build/rover_nav/build/lib
+creating /home/arghyasinha/rover_ws/build/rover_nav/build/lib/rover_nav
+copying rover_nav/__init__.py -> /home/arghyasinha/rover_ws/build/rover_nav/build/lib/rover_nav
+running install
+running install_lib
+creating /home/arghyasinha/rover_ws/install/rover_nav/lib/python3.12/site-packages/rover_nav
+copying /home/arghyasinha/rover_ws/build/rover_nav/build/lib/rover_nav/__init__.py -> /home/arghyasinha/rover_ws/install/rover_nav/lib/python3.12/site-packages/rover_nav
+byte-compiling /home/arghyasinha/rover_ws/install/rover_nav/lib/python3.12/site-packages/rover_nav/__init__.py to __init__.cpython-312.pyc
+running install_data
+copying resource/rover_nav -> /home/arghyasinha/rover_ws/install/rover_nav/share/ament_index/resource_index/packages
+copying package.xml -> /home/arghyasinha/rover_ws/install/rover_nav/share/rover_nav
+running install_egg_info
+Copying ../../build/rover_nav/rover_nav.egg-info to /home/arghyasinha/rover_ws/install/rover_nav/lib/python3.12/site-packages/rover_nav-0.0.0-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/home/arghyasinha/rover_ws/build/rover_nav/install.log'

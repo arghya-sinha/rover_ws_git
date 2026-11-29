@@ -1,0 +1,5 @@
+  File "/home/arghyasinha/rover_ws/install/rover_nav/lib/python3.12/site-packages/rover_nav/drive_node.py", line 64
+    if (health_msg.data == 'OVERHEAT') || (health_msg.data == 'CRITICAL'):
+                                        ^
+SyntaxError: invalid syntax
+

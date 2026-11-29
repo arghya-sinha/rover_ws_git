@@ -1,0 +1,22 @@
+[0.074s] Invoking command in '/home/arghyasinha/rover_ws/build/mars_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arghyasinha/rover_ws/src/rover_power/install/rover_power:/home/arghyasinha/rover_ws/install/rover_power:/home/arghyasinha/rover_ws/install/rover_nav:/opt/ros/jazzy /usr/bin/cmake --build /home/arghyasinha/rover_ws/build/mars_msgs -- -j2 -l2
+[1.462s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.540s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.608s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.892s] -- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[3.102s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[3.151s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[3.247s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.333s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.496s] -- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[3.555s] -- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[3.940s] -- Configuring incomplete, errors occurred!
+[3.945s] [31mCMake Error at /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:223 (message):
+[3.945s]   Packages installing interfaces must include
+[3.945s]   '<member_of_group>rosidl_interface_packages</member_of_group>' in their
+[3.945s]   package.xml
+[3.945s] Call Stack (most recent call first):
+[3.945s]   CMakeLists.txt:29 (rosidl_generate_interfaces)
+[3.945s] 
+[3.945s] [0m
+[3.987s] gmake: *** [Makefile:226: cmake_check_build_system] Error 1
+[3.995s] Invoked command in '/home/arghyasinha/rover_ws/build/mars_msgs' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arghyasinha/rover_ws/src/rover_power/install/rover_power:/home/arghyasinha/rover_ws/install/rover_power:/home/arghyasinha/rover_ws/install/rover_nav:/opt/ros/jazzy /usr/bin/cmake --build /home/arghyasinha/rover_ws/build/mars_msgs -- -j2 -l2

@@ -1,0 +1,6 @@
+[0.000000] (-) TimerEvent: {}
+[0.000140] (-) JobUnselected: {'identifier': 'mars_msgs'}
+[0.000174] (-) JobUnselected: {'identifier': 'rover_nav'}
+[0.000208] (-) JobUnselected: {'identifier': 'rover_nav'}
+[0.000227] (-) JobUnselected: {'identifier': 'rover_power'}
+[0.000236] (-) EventReactorShutdown: {}

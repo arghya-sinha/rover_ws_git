@@ -1,0 +1,271 @@
+[0.000000] (-) TimerEvent: {}
+[0.002442] (mars_msgs) JobQueued: {'identifier': 'mars_msgs', 'dependencies': OrderedDict()}
+[0.002499] (mars_msgs) JobStarted: {'identifier': 'mars_msgs'}
+[0.013390] (mars_msgs) JobProgress: {'identifier': 'mars_msgs', 'progress': 'cmake'}
+[0.020815] (mars_msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/arghyasinha/rover_ws/src/mars_msgs', '-DCMAKE_INSTALL_PREFIX=/home/arghyasinha/rover_ws/src/mars_msgs/install/mars_msgs'], 'cwd': '/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'USER': 'arghyasinha', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arghyasinha', 'OLDPWD': '/home/arghyasinha/rover_ws', 'TERMINFO': '/home/arghyasinha/.local/kitty.app/lib/kitty/terminfo', 'DESKTOP_SESSION': 'ubuntu', 'KITTY_INSTALLATION_DIR': '/home/arghyasinha/.local/kitty.app/lib/kitty', 'GIO_LAUNCHED_DESKTOP_FILE': '/home/arghyasinha/.local/share/applications/kitty.desktop', 'GTK_MODULES': 'gail:atk-bridge', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'MANAGERPID': '1669', 'KITTY_PID': '2525', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'SYSTEMD_EXEC_PID': '1835', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '2525', 'COLORTERM': 'truecolor', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'COLCON_PREFIX_PATH': '/home/arghyasinha/rover_ws/install:/home/arghyasinha/rover_ws/src/rover_power/install:/home/arghyasinha/rover_ws/src/rover_power/launch/install', 'LOGNAME': 'arghyasinha', '_': '/usr/bin/colcon', 'JOURNAL_STREAM': '8:15236', 'XDG_SESSION_CLASS': 'user', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'ROS_VERSION': '2', 'USERNAME': 'arghyasinha', 'TERM': 'xterm-kitty', 'KITTY_PUBLIC_KEY': '1:YEzI-?RyaW4wSBVI!^^nI7em*jLp=g`H}eNlI@#n', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/home/arghyasinha/.local/kitty.app/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/arghyasmacneo:@/tmp/.ICE-unix/1795,unix/arghyasmacneo:/tmp/.ICE-unix/1795', 'INVOCATION_ID': '6fed125183094eb4a5fe3f0e1eaac58d', 'XDG_RUNTIME_DIR': '/run/user/1000', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'DESKTOP_STARTUP_ID': 'gnome-shell/kitty/1835-0-arghyasmacneo_TIME173716', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XMODIFIERS': '@im=ibus', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.6SVZY3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/arghyasinha/rover_ws/src/rover_power/install/rover_power:/home/arghyasinha/rover_ws/install/rover_power:/home/arghyasinha/rover_ws/install/rover_nav:/home/arghyasinha/rover_ws/install/mars_msgs:/opt/ros/jazzy', 'SHELL': '/usr/bin/zsh', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'KITTY_WINDOW_ID': '1', 'GJS_DEBUG_OUTPUT': 'stderr', 'QT_IM_MODULE': 'ibus', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'LC_ALL': 'en_US.UTF-8', 'PWD': '/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs', 'XDG_DATA_DIRS': '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arghyasinha/rover_ws/src/rover_power/install/rover_power/lib/python3.12/site-packages:/home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages:/home/arghyasinha/rover_ws/install/rover_nav/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'MANPATH': '/home/arghyasinha/.local/kitty.app/share/man:', 'CMAKE_PREFIX_PATH': '/home/arghyasinha/rover_ws/install/mars_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/arghyasinha/rover_ws/src/rover_power/install/rover_power:/home/arghyasinha/rover_ws/install/rover_power:/home/arghyasinha/rover_ws/install/rover_nav:/opt/ros/jazzy'}), 'shell': False}
+[0.100238] (-) TimerEvent: {}
+[0.201459] (-) TimerEvent: {}
+[0.305494] (-) TimerEvent: {}
+[0.406506] (-) TimerEvent: {}
+[0.510667] (-) TimerEvent: {}
+[0.626475] (-) TimerEvent: {}
+[0.727753] (-) TimerEvent: {}
+[0.831560] (-) TimerEvent: {}
+[0.933540] (-) TimerEvent: {}
+[1.035692] (-) TimerEvent: {}
+[1.139494] (-) TimerEvent: {}
+[1.242888] (-) TimerEvent: {}
+[1.343536] (-) TimerEvent: {}
+[1.444245] (-) TimerEvent: {}
+[1.544801] (-) TimerEvent: {}
+[1.645917] (-) TimerEvent: {}
+[1.748477] (-) TimerEvent: {}
+[1.768484] (mars_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[1.848673] (-) TimerEvent: {}
+[1.949092] (-) TimerEvent: {}
+[2.049444] (-) TimerEvent: {}
+[2.149829] (-) TimerEvent: {}
+[2.252406] (-) TimerEvent: {}
+[2.353672] (-) TimerEvent: {}
+[2.458522] (-) TimerEvent: {}
+[2.559004] (-) TimerEvent: {}
+[2.659365] (-) TimerEvent: {}
+[2.767496] (-) TimerEvent: {}
+[2.867898] (-) TimerEvent: {}
+[2.968445] (-) TimerEvent: {}
+[3.069100] (-) TimerEvent: {}
+[3.171028] (-) TimerEvent: {}
+[3.255666] (mars_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[3.271289] (-) TimerEvent: {}
+[3.335372] (mars_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[3.374948] (-) TimerEvent: {}
+[3.476081] (-) TimerEvent: {}
+[3.578542] (-) TimerEvent: {}
+[3.682599] (-) TimerEvent: {}
+[3.787605] (-) TimerEvent: {}
+[3.789628] (mars_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[3.802247] (mars_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[3.806678] (mars_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[3.815433] (mars_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[3.828494] (mars_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[3.887744] (-) TimerEvent: {}
+[3.990386] (-) TimerEvent: {}
+[4.092331] (-) TimerEvent: {}
+[4.194325] (-) TimerEvent: {}
+[4.244478] (mars_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[4.251501] (mars_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[4.251773] (mars_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[4.252239] (mars_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[4.262169] (mars_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[4.294459] (-) TimerEvent: {}
+[4.394843] (-) TimerEvent: {}
+[4.402364] (mars_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[4.498453] (-) TimerEvent: {}
+[4.566035] (mars_msgs) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[4.599106] (-) TimerEvent: {}
+[4.699619] (-) TimerEvent: {}
+[4.800040] (-) TimerEvent: {}
+[4.903477] (-) TimerEvent: {}
+[4.915477] (mars_msgs) StdoutLine: {'line': b'-- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)\n'}
+[4.986476] (mars_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[5.003595] (-) TimerEvent: {}
+[5.009055] (mars_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[5.049814] (mars_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[5.089530] (mars_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[5.105451] (-) TimerEvent: {}
+[5.159423] (mars_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[5.185461] (mars_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[5.205580] (-) TimerEvent: {}
+[5.306243] (-) TimerEvent: {}
+[5.408543] (-) TimerEvent: {}
+[5.509348] (-) TimerEvent: {}
+[5.612069] (-) TimerEvent: {}
+[5.723820] (-) TimerEvent: {}
+[5.824491] (-) TimerEvent: {}
+[5.924951] (-) TimerEvent: {}
+[6.025450] (-) TimerEvent: {}
+[6.125792] (-) TimerEvent: {}
+[6.226374] (-) TimerEvent: {}
+[6.329734] (-) TimerEvent: {}
+[6.430329] (-) TimerEvent: {}
+[6.448728] (mars_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.2 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[6.534448] (-) TimerEvent: {}
+[6.634786] (-) TimerEvent: {}
+[6.735457] (-) TimerEvent: {}
+[6.837652] (-) TimerEvent: {}
+[6.938465] (-) TimerEvent: {}
+[7.040397] (-) TimerEvent: {}
+[7.140686] (-) TimerEvent: {}
+[7.243663] (-) TimerEvent: {}
+[7.343958] (-) TimerEvent: {}
+[7.445525] (-) TimerEvent: {}
+[7.546133] (-) TimerEvent: {}
+[7.646753] (-) TimerEvent: {}
+[7.749522] (-) TimerEvent: {}
+[7.783508] (mars_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[7.851485] (-) TimerEvent: {}
+[7.951794] (-) TimerEvent: {}
+[8.052341] (-) TimerEvent: {}
+[8.154549] (-) TimerEvent: {}
+[8.258457] (-) TimerEvent: {}
+[8.296479] (mars_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[8.302407] (mars_msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[8.360433] (-) TimerEvent: {}
+[8.460728] (-) TimerEvent: {}
+[8.514458] (mars_msgs) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3  \n'}
+[8.560922] (-) TimerEvent: {}
+[8.661363] (-) TimerEvent: {}
+[8.761680] (-) TimerEvent: {}
+[8.865361] (-) TimerEvent: {}
+[8.967462] (-) TimerEvent: {}
+[9.067810] (-) TimerEvent: {}
+[9.170440] (-) TimerEvent: {}
+[9.272451] (-) TimerEvent: {}
+[9.282123] (mars_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[9.372605] (-) TimerEvent: {}
+[9.473035] (-) TimerEvent: {}
+[9.573813] (-) TimerEvent: {}
+[9.585452] (mars_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[9.603724] (mars_msgs) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[9.607159] (mars_msgs) StdoutLine: {'line': b'-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs/rosidl_generator_c>;$<BUILD_INTERFACE:/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs/rosidl_typesupport_fastrtps_c>;$<BUILD_INTERFACE:/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs/rosidl_generator_cpp>;$<BUILD_INTERFACE:/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs/rosidl_typesupport_fastrtps_cpp>;$<BUILD_INTERFACE:/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs/rosidl_typesupport_introspection_c>;$<BUILD_INTERFACE:/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs/rosidl_typesupport_introspection_cpp>;/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs/rosidl_generator_c;/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs/rosidl_generator_py\n'}
+[9.607230] (mars_msgs) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[9.610426] (mars_msgs) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[9.610477] (mars_msgs) StdoutLine: {'line': b"-- Configured 'flake8' exclude dirs and/or files: \n"}
+[9.614557] (mars_msgs) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[9.617274] (mars_msgs) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[9.625636] (mars_msgs) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[9.626563] (mars_msgs) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[9.630473] (mars_msgs) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[9.659604] (mars_msgs) StdoutLine: {'line': b'-- Configuring done (9.6s)\n'}
+[9.674041] (-) TimerEvent: {}
+[9.774342] (-) TimerEvent: {}
+[9.779355] (mars_msgs) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[9.795977] (mars_msgs) StdoutLine: {'line': b'-- Build files have been written to: /home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs\n'}
+[9.828154] (mars_msgs) CommandEnded: {'returncode': 0}
+[9.829649] (mars_msgs) JobProgress: {'identifier': 'mars_msgs', 'progress': 'build'}
+[9.836390] (mars_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs', '--', '-j2', '-l2'], 'cwd': '/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'USER': 'arghyasinha', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arghyasinha', 'OLDPWD': '/home/arghyasinha/rover_ws', 'TERMINFO': '/home/arghyasinha/.local/kitty.app/lib/kitty/terminfo', 'DESKTOP_SESSION': 'ubuntu', 'KITTY_INSTALLATION_DIR': '/home/arghyasinha/.local/kitty.app/lib/kitty', 'GIO_LAUNCHED_DESKTOP_FILE': '/home/arghyasinha/.local/share/applications/kitty.desktop', 'GTK_MODULES': 'gail:atk-bridge', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'MANAGERPID': '1669', 'KITTY_PID': '2525', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'SYSTEMD_EXEC_PID': '1835', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '2525', 'COLORTERM': 'truecolor', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'COLCON_PREFIX_PATH': '/home/arghyasinha/rover_ws/install:/home/arghyasinha/rover_ws/src/rover_power/install:/home/arghyasinha/rover_ws/src/rover_power/launch/install', 'LOGNAME': 'arghyasinha', '_': '/usr/bin/colcon', 'JOURNAL_STREAM': '8:15236', 'XDG_SESSION_CLASS': 'user', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'ROS_VERSION': '2', 'USERNAME': 'arghyasinha', 'TERM': 'xterm-kitty', 'KITTY_PUBLIC_KEY': '1:YEzI-?RyaW4wSBVI!^^nI7em*jLp=g`H}eNlI@#n', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/home/arghyasinha/.local/kitty.app/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/arghyasmacneo:@/tmp/.ICE-unix/1795,unix/arghyasmacneo:/tmp/.ICE-unix/1795', 'INVOCATION_ID': '6fed125183094eb4a5fe3f0e1eaac58d', 'XDG_RUNTIME_DIR': '/run/user/1000', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'DESKTOP_STARTUP_ID': 'gnome-shell/kitty/1835-0-arghyasmacneo_TIME173716', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XMODIFIERS': '@im=ibus', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.6SVZY3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/arghyasinha/rover_ws/src/rover_power/install/rover_power:/home/arghyasinha/rover_ws/install/rover_power:/home/arghyasinha/rover_ws/install/rover_nav:/home/arghyasinha/rover_ws/install/mars_msgs:/opt/ros/jazzy', 'SHELL': '/usr/bin/zsh', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'KITTY_WINDOW_ID': '1', 'GJS_DEBUG_OUTPUT': 'stderr', 'QT_IM_MODULE': 'ibus', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'LC_ALL': 'en_US.UTF-8', 'PWD': '/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs', 'XDG_DATA_DIRS': '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arghyasinha/rover_ws/src/rover_power/install/rover_power/lib/python3.12/site-packages:/home/arghyasinha/rover_ws/install/rover_power/lib/python3.12/site-packages:/home/arghyasinha/rover_ws/install/rover_nav/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'MANPATH': '/home/arghyasinha/.local/kitty.app/share/man:', 'CMAKE_PREFIX_PATH': '/home/arghyasinha/rover_ws/install/mars_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/arghyasinha/rover_ws/src/rover_power/install/rover_power:/home/arghyasinha/rover_ws/install/rover_power:/home/arghyasinha/rover_ws/install/rover_nav:/opt/ros/jazzy'}), 'shell': False}
+[9.874750] (-) TimerEvent: {}
+[9.944536] (mars_msgs) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating Rust code for ROS interfaces\x1b[0m\n'}
+[9.976516] (-) TimerEvent: {}
+[10.078513] (-) TimerEvent: {}
+[10.180510] (-) TimerEvent: {}
+[10.280912] (-) TimerEvent: {}
+[10.346382] (mars_msgs) StdoutLine: {'line': b'[  2%] Built target mars_msgs__rs\n'}
+[10.383450] (-) TimerEvent: {}
+[10.387519] (mars_msgs) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[10.489563] (-) TimerEvent: {}
+[10.590165] (-) TimerEvent: {}
+[10.685903] (mars_msgs) StdoutLine: {'line': b'[  5%] Built target mars_msgs__rosidl_generator_type_description\n'}
+[10.690434] (-) TimerEvent: {}
+[10.703456] (mars_msgs) StdoutLine: {'line': b'[  5%] Built target ament_cmake_python_copy_mars_msgs\n'}
+[10.708494] (mars_msgs) StdoutLine: {'line': b'[  8%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[10.790631] (-) TimerEvent: {}
+[10.891455] (-) TimerEvent: {}
+[10.991899] (-) TimerEvent: {}
+[11.092436] (-) TimerEvent: {}
+[11.168390] (mars_msgs) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/mars_msgs__rosidl_generator_c.dir/rosidl_generator_c/mars_msgs/msg/detail/rover_odometry__description.c.o\x1b[0m\n'}
+[11.194494] (-) TimerEvent: {}
+[11.294961] (-) TimerEvent: {}
+[11.344457] (mars_msgs) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/mars_msgs__rosidl_generator_c.dir/rosidl_generator_c/mars_msgs/msg/detail/rover_odometry__functions.c.o\x1b[0m\n'}
+[11.396512] (-) TimerEvent: {}
+[11.420959] (mars_msgs) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/mars_msgs__rosidl_generator_c.dir/rosidl_generator_c/mars_msgs/msg/detail/rover_odometry__type_support.c.o\x1b[0m\n'}
+[11.456504] (mars_msgs) StdoutLine: {'line': b'[ 20%] \x1b[32m\x1b[1mLinking C shared library libmars_msgs__rosidl_generator_c.so\x1b[0m\n'}
+[11.497000] (-) TimerEvent: {}
+[11.573518] (mars_msgs) StdoutLine: {'line': b'[ 20%] Built target mars_msgs__rosidl_generator_c\n'}
+[11.593830] (mars_msgs) StdoutLine: {'line': b'[ 22%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[11.597298] (-) TimerEvent: {}
+[11.697750] (-) TimerEvent: {}
+[11.798419] (-) TimerEvent: {}
+[11.900544] (-) TimerEvent: {}
+[11.964784] (mars_msgs) StdoutLine: {'line': b'[ 22%] Built target mars_msgs__cpp\n'}
+[12.002311] (-) TimerEvent: {}
+[12.102645] (-) TimerEvent: {}
+[12.202970] (-) TimerEvent: {}
+[12.303571] (-) TimerEvent: {}
+[12.405588] (-) TimerEvent: {}
+[12.429292] (mars_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[12.430634] (mars_msgs) StdoutLine: {'line': b'creating mars_msgs.egg-info\n'}
+[12.468498] (mars_msgs) StdoutLine: {'line': b'writing mars_msgs.egg-info/PKG-INFO\n'}
+[12.468668] (mars_msgs) StdoutLine: {'line': b'writing dependency_links to mars_msgs.egg-info/dependency_links.txt\n'}
+[12.468715] (mars_msgs) StdoutLine: {'line': b'writing top-level names to mars_msgs.egg-info/top_level.txt\n'}
+[12.468748] (mars_msgs) StdoutLine: {'line': b"writing manifest file 'mars_msgs.egg-info/SOURCES.txt'\n"}
+[12.505777] (-) TimerEvent: {}
+[12.545837] (mars_msgs) StdoutLine: {'line': b"reading manifest file 'mars_msgs.egg-info/SOURCES.txt'\n"}
+[12.546004] (mars_msgs) StdoutLine: {'line': b"writing manifest file 'mars_msgs.egg-info/SOURCES.txt'\n"}
+[12.601897] (mars_msgs) StdoutLine: {'line': b'[ 22%] Built target ament_cmake_python_build_mars_msgs_egg\n'}
+[12.606052] (-) TimerEvent: {}
+[12.617937] (mars_msgs) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[12.706404] (-) TimerEvent: {}
+[12.808466] (-) TimerEvent: {}
+[12.908723] (-) TimerEvent: {}
+[13.009048] (-) TimerEvent: {}
+[13.021546] (mars_msgs) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding C object CMakeFiles/mars_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mars_msgs/msg/detail/rover_odometry__type_support.c.o\x1b[0m\n'}
+[13.082900] (mars_msgs) StdoutLine: {'line': b'[ 31%] \x1b[32m\x1b[1mLinking C shared library libmars_msgs__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[13.109330] (-) TimerEvent: {}
+[13.132539] (mars_msgs) StdoutLine: {'line': b'[ 31%] Built target mars_msgs__rosidl_typesupport_introspection_c\n'}
+[13.143912] (mars_msgs) StdoutLine: {'line': b'[ 34%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[13.211486] (-) TimerEvent: {}
+[13.323468] (-) TimerEvent: {}
+[13.425536] (-) TimerEvent: {}
+[13.526368] (-) TimerEvent: {}
+[13.571446] (mars_msgs) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/mars_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mars_msgs/msg/rover_odometry__type_support.cpp.o\x1b[0m\n'}
+[13.630096] (-) TimerEvent: {}
+[13.680627] (mars_msgs) StdoutLine: {'line': b'[ 40%] \x1b[32m\x1b[1mLinking CXX shared library libmars_msgs__rosidl_typesupport_c.so\x1b[0m\n'}
+[13.730452] (-) TimerEvent: {}
+[13.745818] (mars_msgs) StdoutLine: {'line': b'[ 40%] Built target mars_msgs__rosidl_typesupport_c\n'}
+[13.753359] (mars_msgs) StdoutLine: {'line': b'[ 42%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[13.830584] (-) TimerEvent: {}
+[13.931007] (-) TimerEvent: {}
+[14.031477] (-) TimerEvent: {}
+[14.134573] (mars_msgs) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/mars_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mars_msgs/msg/detail/rover_odometry__type_support.cpp.o\x1b[0m\n'}
+[14.134729] (-) TimerEvent: {}
+[14.235060] (-) TimerEvent: {}
+[14.337486] (-) TimerEvent: {}
+[14.437933] (-) TimerEvent: {}
+[14.538965] (-) TimerEvent: {}
+[14.642125] (-) TimerEvent: {}
+[14.744523] (-) TimerEvent: {}
+[14.847443] (-) TimerEvent: {}
+[14.950506] (-) TimerEvent: {}
+[15.052275] (-) TimerEvent: {}
+[15.170855] (-) TimerEvent: {}
+[15.273768] (-) TimerEvent: {}
+[15.381438] (-) TimerEvent: {}
+[15.482183] (-) TimerEvent: {}
+[15.589583] (-) TimerEvent: {}
+[15.652149] (mars_msgs) StdoutLine: {'line': b'[ 48%] \x1b[32m\x1b[1mLinking CXX shared library libmars_msgs__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[15.692522] (-) TimerEvent: {}
+[15.793128] (-) TimerEvent: {}
+[15.795688] (mars_msgs) StdoutLine: {'line': b'[ 48%] Built target mars_msgs__rosidl_typesupport_introspection_cpp\n'}
+[15.812490] (mars_msgs) StdoutLine: {'line': b'[ 51%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[15.893432] (-) TimerEvent: {}
+[15.996474] (-) TimerEvent: {}
+[16.096841] (-) TimerEvent: {}
+[16.198506] (-) TimerEvent: {}
+[16.208165] (mars_msgs) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/mars_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mars_msgs/msg/rover_odometry__type_support.cpp.o\x1b[0m\n'}
+[16.300536] (-) TimerEvent: {}
+[16.400981] (-) TimerEvent: {}
+[16.501592] (-) TimerEvent: {}
+[16.604724] (-) TimerEvent: {}
+[16.674540] (mars_msgs) StdoutLine: {'line': b'[ 57%] \x1b[32m\x1b[1mLinking CXX shared library libmars_msgs__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[16.704904] (-) TimerEvent: {}
+[16.746547] (mars_msgs) StdoutLine: {'line': b'[ 57%] Built target mars_msgs__rosidl_typesupport_cpp\n'}
+[16.753132] (mars_msgs) StdoutLine: {'line': b'[ 60%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[16.806522] (-) TimerEvent: {}
+[16.908485] (-) TimerEvent: {}
+[17.008793] (-) TimerEvent: {}
+[17.109250] (-) TimerEvent: {}
+[17.181327] (mars_msgs) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/mars_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mars_msgs/msg/detail/rover_odometry__type_support_c.cpp.o\x1b[0m\n'}
+[17.209336] (-) TimerEvent: {}
+[17.310373] (-) TimerEvent: {}
+[17.411092] (-) TimerEvent: {}
+[17.516730] (-) TimerEvent: {}
+[17.612587] (mars_msgs) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/mars_msgs__rosidl_typesupport_fastrtps_c.dir/build.make:156: CMakeFiles/mars_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mars_msgs/msg/detail/rover_odometry__type_support_c.cpp.o] Interrupt\n'}
+[17.612972] (mars_msgs) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:286: CMakeFiles/mars_msgs__rosidl_typesupport_fastrtps_c.dir/all] Interrupt\n'}
+[17.613070] (mars_msgs) StderrLine: {'line': b'gmake: *** wait: No child processes.  Stop.\n'}
+[17.613158] (mars_msgs) StderrLine: {'line': b'gmake: *** Waiting for unfinished jobs....\n'}
+[17.613190] (mars_msgs) StderrLine: {'line': b'gmake: *** wait: No child processes.  Stop.\n'}
+[17.623337] (-) TimerEvent: {}
+[17.631020] (mars_msgs) CommandEnded: {'returncode': -2}
+[17.677602] (mars_msgs) JobEnded: {'identifier': 'mars_msgs', 'rc': 'SIGINT'}
+[17.692323] (-) EventReactorShutdown: {}

@@ -1,0 +1,85 @@
+[0.229s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'mars_msgs']
+[0.229s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=2, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['mars_msgs'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xed38c0982bd0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xed38c0b93a40>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xed38c0b93a40>>)
+[0.370s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.370s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.370s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.370s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.370s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.370s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.370s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/arghyasinha/rover_ws/src/mars_msgs'
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.423s] DEBUG:colcon.colcon_core.package_identification:Package '.' with type 'ros.ament_cmake' and name 'mars_msgs'
+[0.426s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.426s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.426s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.426s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.426s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.449s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.449s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.450s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /home/arghyasinha/rover_ws/install
+[0.451s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/arghyasinha/rover_ws/src/rover_power/install
+[0.451s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 0 installed packages in /home/arghyasinha/rover_ws/src/rover_power/launch/install
+[0.452s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 288 installed packages in /opt/ros/jazzy
+[0.452s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.482s] Level 5:colcon.colcon_core.verb:set package 'mars_msgs' build argument 'cmake_args' from command line to 'None'
+[0.482s] Level 5:colcon.colcon_core.verb:set package 'mars_msgs' build argument 'cmake_target' from command line to 'None'
+[0.483s] Level 5:colcon.colcon_core.verb:set package 'mars_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.483s] Level 5:colcon.colcon_core.verb:set package 'mars_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.483s] Level 5:colcon.colcon_core.verb:set package 'mars_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.483s] Level 5:colcon.colcon_core.verb:set package 'mars_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.483s] Level 5:colcon.colcon_core.verb:set package 'mars_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.483s] Level 5:colcon.colcon_core.verb:set package 'mars_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.483s] Level 5:colcon.colcon_core.verb:set package 'mars_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.483s] DEBUG:colcon.colcon_core.verb:Building package 'mars_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arghyasinha/rover_ws/src/mars_msgs/install/mars_msgs', 'merge_install': False, 'path': '/home/arghyasinha/rover_ws/src/mars_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.483s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.484s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.484s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/arghyasinha/rover_ws/src/mars_msgs' with build type 'ament_cmake'
+[0.484s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/arghyasinha/rover_ws/src/mars_msgs'
+[0.485s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.485s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.485s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.505s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arghyasinha/rover_ws/src/rover_power/install/rover_power:/home/arghyasinha/rover_ws/install/rover_power:/home/arghyasinha/rover_ws/install/rover_nav:/opt/ros/jazzy /usr/bin/cmake /home/arghyasinha/rover_ws/src/mars_msgs -DCMAKE_INSTALL_PREFIX=/home/arghyasinha/rover_ws/src/mars_msgs/install/mars_msgs
+[10.312s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arghyasinha/rover_ws/src/rover_power/install/rover_power:/home/arghyasinha/rover_ws/install/rover_power:/home/arghyasinha/rover_ws/install/rover_nav:/opt/ros/jazzy /usr/bin/cmake /home/arghyasinha/rover_ws/src/mars_msgs -DCMAKE_INSTALL_PREFIX=/home/arghyasinha/rover_ws/src/mars_msgs/install/mars_msgs
+[10.320s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arghyasinha/rover_ws/src/rover_power/install/rover_power:/home/arghyasinha/rover_ws/install/rover_power:/home/arghyasinha/rover_ws/install/rover_nav:/opt/ros/jazzy /usr/bin/cmake --build /home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs -- -j2 -l2
+[18.086s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete was interrupted
+[18.095s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete again
+[18.117s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs' returned '-2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arghyasinha/rover_ws/src/rover_power/install/rover_power:/home/arghyasinha/rover_ws/install/rover_power:/home/arghyasinha/rover_ws/install/rover_nav:/opt/ros/jazzy /usr/bin/cmake --build /home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs -- -j2 -l2
+[18.122s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mars_msgs)
+[18.130s] Level 1:colcon.colcon_core.environment:checking '/home/arghyasinha/rover_ws/src/mars_msgs/install/mars_msgs' for CMake module files
+[18.130s] Level 1:colcon.colcon_core.environment:checking '/home/arghyasinha/rover_ws/src/mars_msgs/install/mars_msgs' for CMake config files
+[18.131s] Level 1:colcon.colcon_core.environment:checking '/home/arghyasinha/rover_ws/src/mars_msgs/install/mars_msgs/bin'
+[18.131s] Level 1:colcon.colcon_core.environment:checking '/home/arghyasinha/rover_ws/src/mars_msgs/install/mars_msgs/lib/pkgconfig/mars_msgs.pc'
+[18.134s] Level 1:colcon.colcon_core.environment:checking '/home/arghyasinha/rover_ws/src/mars_msgs/install/mars_msgs/lib/python3.12/site-packages'
+[18.135s] Level 1:colcon.colcon_core.environment:checking '/home/arghyasinha/rover_ws/src/mars_msgs/install/mars_msgs/bin'
+[18.135s] INFO:colcon.colcon_core.shell:Creating package script '/home/arghyasinha/rover_ws/src/mars_msgs/install/mars_msgs/share/mars_msgs/package.ps1'
+[18.153s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arghyasinha/rover_ws/src/mars_msgs/install/mars_msgs/share/mars_msgs/package.dsv'
+[18.153s] INFO:colcon.colcon_core.shell:Creating package script '/home/arghyasinha/rover_ws/src/mars_msgs/install/mars_msgs/share/mars_msgs/package.sh'
+[18.154s] INFO:colcon.colcon_core.shell:Creating package script '/home/arghyasinha/rover_ws/src/mars_msgs/install/mars_msgs/share/mars_msgs/package.bash'
+[18.157s] INFO:colcon.colcon_core.shell:Creating package script '/home/arghyasinha/rover_ws/src/mars_msgs/install/mars_msgs/share/mars_msgs/package.zsh'
+[18.158s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arghyasinha/rover_ws/src/mars_msgs/install/mars_msgs/share/colcon-core/packages/mars_msgs)
+[18.171s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished
+[18.171s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[18.173s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[18.174s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[18.200s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[18.200s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[18.200s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[18.345s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[18.346s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/arghyasinha/rover_ws/src/mars_msgs/install/local_setup.ps1'
+[18.351s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/arghyasinha/rover_ws/src/mars_msgs/install/_local_setup_util_ps1.py'
+[18.351s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/arghyasinha/rover_ws/src/mars_msgs/install/setup.ps1'
+[18.357s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/arghyasinha/rover_ws/src/mars_msgs/install/local_setup.sh'
+[18.357s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/arghyasinha/rover_ws/src/mars_msgs/install/_local_setup_util_sh.py'
+[18.358s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/arghyasinha/rover_ws/src/mars_msgs/install/setup.sh'
+[18.358s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/arghyasinha/rover_ws/src/mars_msgs/install/local_setup.bash'
+[18.362s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/arghyasinha/rover_ws/src/mars_msgs/install/setup.bash'
+[18.363s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/arghyasinha/rover_ws/src/mars_msgs/install/local_setup.zsh'
+[18.363s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/arghyasinha/rover_ws/src/mars_msgs/install/setup.zsh'

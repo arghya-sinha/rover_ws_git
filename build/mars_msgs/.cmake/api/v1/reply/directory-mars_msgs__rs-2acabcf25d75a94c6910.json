@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "mars_msgs__rs",
+		"source" : "/home/arghyasinha/rover_ws/build/mars_msgs/mars_msgs__rs"
+	}
+}

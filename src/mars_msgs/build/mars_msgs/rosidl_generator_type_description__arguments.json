@@ -1,0 +1,12 @@
+{
+  "package_name": "mars_msgs",
+  "output_dir": "/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs/rosidl_generator_type_description/mars_msgs",
+  "idl_tuples": [
+    "/home/arghyasinha/rover_ws/src/mars_msgs/build/mars_msgs/rosidl_adapter/mars_msgs:msg/RoverOdometry.idl"
+  ],
+  "include_paths": [
+    "std_msgs:/opt/ros/jazzy/share/std_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces",
+    "geometry_msgs:/opt/ros/jazzy/share/geometry_msgs"
+  ]
+}
